@@ -1,0 +1,51 @@
+:root {
+  /* colors */
+  --color-primary: #fff;
+  --color-primary-inverted: #000;
+  --color-text-placeholder: #3f4958;
+  --color-bg: #343d4b;
+  --color-bg-card: #272e37;
+  --color-bg-hover: #3a434f;
+  --color-bg-main: #222831;
+  --color-gradient: linear-gradient(
+    91deg,
+    rgba(144, 217, 224, 0.9) 0.2%,
+    rgba(84, 96, 230, 0.9) 100%
+  );
+  --color-gradient-inverted: linear-gradient(
+    256deg,
+    rgba(144, 217, 224, 0.9) 9.04%,
+    rgba(84, 96, 230, 0.9) 92.2%
+  );
+  /* fonts */
+  --font-montserrat: 'Montserrat', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+
+  body {
+    font-family: var(--font-montserrat);
+    color: var(--color-primary);
+    background-color: var(--color-bg);
+
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+  }
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+}
